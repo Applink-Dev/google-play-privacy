@@ -1,0 +1,27 @@
+name: Privacy inquiry
+description: Ask a general privacy question about one of the offline GPF005 games.
+title: "Privacy inquiry: "
+labels:
+  - privacy
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Do not include passwords, financial information, government identifiers, precise location, or other sensitive personal data. These games do not create accounts or retain server-side player data.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Game
+      options:
+        - Orbit Orchard
+        - Prism Relay
+        - Pocket Rail Yard
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: General privacy question
+      description: Describe the policy question without sharing sensitive personal data.
+    validations:
+      required: true
